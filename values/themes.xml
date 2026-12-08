@@ -1,0 +1,37 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <style name="Base.Theme.Semyon_Files" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="popupMenuBackground">@drawable/background2</item>
+        <item name="android:itemTextAppearance">@style/MyPopupMenuTextAppearance</item>
+        <item name="itemTextAppearance">@style/MyPopupMenuTextAppearance</item>
+        <item name="android:textColorHighlight">@color/odin</item>
+        <item name="colorControlActivated">@color/odin</item>
+        <item name="colorAccent">@color/white</item>
+
+    </style>
+
+    <style name="MyPopupMenuTextAppearance" parent="TextAppearance.AppCompat.Widget.PopupMenu.Large">
+        <item name="android:textColor">@color/white</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textSize">15sp</item>
+    </style>
+
+    <style name="Theme.App.Starting" parent="Theme.SplashScreen">
+        <item name="windowSplashScreenBackground">@color/odin</item>
+        <item name="windowSplashScreenAnimatedIcon">@android:color/transparent</item>
+        <item name="postSplashScreenTheme">@style/Theme.Semyon_Files</item>
+    </style>
+
+    <style name="ShapeAppearance.ImageView.Rounded20dp" parent="ShapeAppearance.MaterialComponents.SmallComponent">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">20dp</item>
+    </style>
+
+    <style name="CustomAlertDialog" parent="Theme.AppCompat.Dialog.Alert">
+        <item name="android:windowBackground">@drawable/dialog_background</item>
+
+        <item name="android:textColorPrimary">#FFFFFF</item>
+        <item name="android:textColor">#FFFFFF</item>
+    </style>
+
+    <style name="Theme.Semyon_Files" parent="Base.Theme.Semyon_Files" />
+</resources>
